@@ -1,0 +1,17 @@
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+
+faces/
+
+attendance/
+attendance_history/
+
+static/reports/
+
+.env
+
+.vscode/
+.idea/
